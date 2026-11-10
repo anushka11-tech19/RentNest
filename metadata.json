@@ -1,0 +1,6 @@
+{
+  "name": "RentNest — Student Campus Rental Marketplace",
+  "description": "Why buy it when you can rent it? An animated, premium student rental marketplace for hostel and campus essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
